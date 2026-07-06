@@ -123,12 +123,12 @@ Integration tests via testcontainers — `mongo:6` container, no mocks. `TestMai
 
 ## Environment Variables
 
-| Variable | Description |
-|---|---|
-| `PORT` | HTTP port (defaults to 8080) |
-| `DATABASE_URL` | MongoDB URI (`mongodb+srv://user:pass@cluster.mongodb.net/`) |
-| `JWT_PUBLIC_KEY` | RSA public key PEM for validating JWTs issued by go-auth |
-| `ALLOWED_ORIGINS` | Comma-separated list of allowed CORS origins |
+| Variable          | Description                                                  |
+| ----------------- | ------------------------------------------------------------ |
+| `PORT`            | HTTP port (defaults to 8080)                                 |
+| `DATABASE_URL`    | MongoDB URI (`mongodb+srv://user:pass@cluster.mongodb.net/`) |
+| `JWT_PUBLIC_KEY`  | RSA public key PEM for validating JWTs issued by go-auth     |
+| `ALLOWED_ORIGINS` | Comma-separated list of allowed CORS origins                 |
 
 Copy `.env.example` to `.env.local` for local dev. Never commit `.env.local`.
 

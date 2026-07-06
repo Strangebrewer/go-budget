@@ -13,7 +13,7 @@ import (
 )
 
 type Handler struct {
-	store  *Store
+	store *Store
 }
 
 func NewHandler(store *Store) *Handler {

@@ -223,9 +223,9 @@ func (h *Handler) seedBillPayments(ctx context.Context, userID uuid.UUID, bills 
 	for _, b := range bills {
 		for _, month := range months {
 			_, err := h.transactionStore.CreateFromBill(ctx, userID, transaction.CreateTransactionRequest{
-				SourceID: b.sourceID,
-				BillID:   b.id,
-				Amount:   b.amount,
+				SourceID:    b.sourceID,
+				BillID:      b.id,
+				Amount:      b.amount,
 				Month:       month,
 				Description: "",
 				Type:        transaction.TransactionTypeDebit,
